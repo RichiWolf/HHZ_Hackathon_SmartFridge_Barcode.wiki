@@ -1,5 +1,5 @@
-# 8	Versuche
-## 8.1	USB Webcam mit PC Software
+
+## 1	USB Webcam mit PC Software
 **Verwendete Produkte:**
 •	Logitech C930E USB Webcam
 -- 1080p 
@@ -27,7 +27,7 @@ Gründe:
 --	Autofokus ist nicht schnell genug. Fokus kann in Software fest eingestellt werden, dann müssen Barcodes aber immer in gleicher Entfernung vorbeibewegt werden. Bringt nur geringe Vorteile.
 -	Auflösung vs. Bilderkennungsrate: Bei hoher Auflösung können die Barcodes besser und in weiterer Entfernung erkannt werden, dafür benötigt die Software mehr Zeit für die Überprüfung/Aktualisierung des Bildes. Bei geringer Auflösung hat man zwar ein flüssigeres Bild, die Erkennung funktioniert jedoch trotzdem nicht besser.
 -	Aktivierung von Erkennung von schrägen Barcodes erhöht die Erkennungszeit ebenfalls leicht.
-## 8.2	Mobile Kameras an Kühlschrank anbringen
+## 2	Mobile Kameras an Kühlschrank anbringen
 **Verwendete Produkte:**
 1.	GoPro Hero 5 Black
 
@@ -40,5 +40,5 @@ Herausfinden, wo die beste Position für Kameras an/in einem Kühlschrank wäre,
 3.	Bilder/Videos am PC manuell untersuchen.
 4.	Statistische Auswertung für jede Position.
 
-## 8.3	Barcode Scanner Apps für Handy evaluieren
-## 8.4	Barcode Software zum gemachte Bilder analysieren
+## 3	Barcode Scanner Apps für Handy evaluieren
+## 4	Barcode Software zum gemachte Bilder analysieren
