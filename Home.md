@@ -19,4 +19,4 @@ Das von Osterwalder entwickelte Value Proposition Canvas wurde im Rahmen dieses 
 
 Der im Canvas beschriebene Service ermöglicht dem Nutzer seine Einkäufe mithilfe der automatisch erzeugten Einkaufsliste zu erledigen. Der Kunde spart sich die Zeit eine manuelle Einkaufsliste anzufertigen, vermeidet Fehleinkäufe und kann die Informationen überall über sein Smartphone abrufen.
 
-
+Das folgende Erklärvideo gibt nochmal Auskunft über den Nutzen und der Funktionsweise der Serviceidee: [Simple Show](https://videos.mysimpleshow.com/0aCBUDVING)
