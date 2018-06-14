@@ -3,8 +3,11 @@ Dieses Projekt entstand im Rahmen des zweitägigen Hackathons des Master-Studien
  
 
 # Beschreibung des Services
-Die folgende Serviceidee beschäftigt sich mit der automatischen Befüllung einer digitalen Einkaufsliste, die über eine App aufgeruft werden kann. Ermöglicht wird der Service durch die Anbringung einer oder mehrerer Kameras im oder außerhalb des Kühlschranks. Mithilfe der Kameras soll der Barcode der herausgenommenen, sowie zurückgestellten Produkte erfasst werden. Eine Barcodelese-Software ermöglicht das Auslesen des Barcodes um das dazugehörige Produkt zu identifizieren. Wird ein Produkt herausgenommen und nicht wieder in den Kühlschrank zurückgelegt, wird er automatisch in die digitale Einkaufsliste aufgenommen. 
+Die folgende Serviceidee beschäftigt sich mit der automatischen Befüllung einer digitalen Einkaufsliste, die über eine App aufgeruft werden kann. Ermöglicht wird der Service durch die Anbringung einer oder mehrerer Kameras im oder außerhalb des Kühlschranks. Mithilfe der Kameras soll der Barcode der herausgenommenen, sowie zurückgestellten Produkte erfasst werden. Eine Barcodelese-Software ermöglicht das Auslesen des Barcodes, um das dazugehörige Produkt zu identifizieren. Wird ein Produkt herausgenommen und nicht wieder in den Kühlschrank zurückgelegt, wird er automatisch in die digitale Einkaufsliste aufgenommen.
 
+Um ein energiesparendes System zu gewährleisten, sollen die Kameras nur aktiviert werden, solange der Kühlschrank geöffnet ist. Das hat den zusätzlichen Vorteil, dass weniger nicht verwertbare Bilder entstehen, die ansonsten aussortiert werden müssten.
+
+Aufgrund der zeitlichen Begrenzung des Hackathons auf zwei Tage ist eine vollständige Umsetzung der Serviceidee nicht möglich. Aus diesem Grund wird im Rahmen des Projekts eine Machbarkeitsanalyse durchgeführt. Hierfür werden verschiedene Kameras an unterschiedliche Positionen in und um den den Kühlschrank angebracht. Die daraus generierten Bilder werden auf ihre Qualität geprüft, wie gut die Produkte und deren Barcodes zu erkennen ist.
 
 # Value Proposition Canvas
 ![Value Proposition Canvas](https://github.com/RichiWolf/HHZ_Hackathon_SmartFridge_Barcode/blob/master/VPC.png)
