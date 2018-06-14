@@ -27,7 +27,7 @@ Neuer: 802.11ac für hohe Datenraten bei 5 GHz. Theoretisch 6Gbit/s möglich. Me
 Kamerasystem (GoPro, Handy, Webcam)
 Sensor, der Türöffnung oder Licht im Kühlschrank erkennt, damit Kamera weiß, wann sie Bilder machen muss.
 
-**5. Physical Thing:** 
+**5. Physical Thing:**  
 Küche und Kühlschrank bilden die Umgebung. Produkte und Barcode sind der eigentliche physikalische Gegenstand
 
 
