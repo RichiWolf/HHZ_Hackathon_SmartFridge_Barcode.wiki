@@ -8,30 +8,11 @@ Welcome to the HHZ_Heckathon_SmartFridge_Barcode wiki!
 
 
 
-# 4	Software zur Barcode Erkennung
 
- - Erkennungssoftware: BcTester
- - Webdienst: Online Barcode Reader
 
-# 5	Hardware (von Umsetzung abhängig):
--	1 oder 2 Scanner-Systeme mit Datenbankanbindung
--	Sensor um Türsensor zu erkennen
--	Licht oder Lautsprecher
--	Analyse System
-
-# 6	Value Proposition Canvas
+# Value Proposition Canvas
 Einfügen aus PPT.
 
-
-# 7	Design Prinzipien
-## Unsichtbar: 
-•	Bewegungssensor steuert Beleuchtung
-•	Technologie arbeitet im Hintergrund, d.h.Benutzer verwendet Technologie nicht separat / nichtzusätzlich zum Objekt
-•	Keine separate GUI
-## Überschreibbar: 
-•	automatisch angeschaltete Beleuchtung kann wieder ausgeschaltet werden
-## Rückkopplung: 
-•	LEDs geben Zustandsinformation, z.B. Beobachtung Licht ist aus
 
 
 
