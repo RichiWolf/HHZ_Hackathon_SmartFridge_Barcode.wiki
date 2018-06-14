@@ -1,5 +1,4 @@
-# 3	Mögliche Konzepte
-## 3.1	Kamera über Kühschrank. Manuelles Drehen nach oben.
+# 1 Kamera über Kühlschrank. Manuelles Scannen des Produktes
 Über dem Kühlschrank wird entweder eine Kamera oder ein Barcode Scanner angebracht, der beim Öffnen der Türe aktiviert wird. Wenn man ein Produkt entnimmt oder hineinstellt, dreht man den Barcode kurz nach oben. Das System gibt ein visuelles oder auditives Feedback über die Erkennung. Der Anwender „checkt“ seine Lebensmittel quasi ein oder aus.
 Erweiterungsmöglichkeiten:
 
@@ -15,7 +14,7 @@ Erweiterungsmöglichkeiten:
 ### Nachteile / Probleme
 ### Bewertung
 
-## 3.2	Vollautomatische Erkennung ohne manuelles Zutun
+# 2 Vollautomatische Erkennung ohne manuelles Zutun
 Es wird versucht, den Barcode in einer natürlichen Bewegung zu erkennen.
 Statistik: Wie oft kann Barcode auf Bildern erkannt werden?
 
@@ -27,7 +26,7 @@ Statistik: Wie oft kann Barcode auf Bildern erkannt werden?
 ### Nachteile / Probleme
 ### Bewertung
 
-## 3.3 	Barcode Scanner App für Android
+# 3 	Barcode Scanner App für Android
 Analyse ist direkt in Kamera System implementiert
 
 ###  Benötigte Hardware
@@ -36,4 +35,4 @@ Analyse ist direkt in Kamera System implementiert
 ### Nachteile / Probleme
 ### Bewertung
 
-## 3.4	Alternative: Scanner am Mülleimer
+# 4 Alternative: Scanner am Mülleimer
