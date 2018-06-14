@@ -1,11 +1,11 @@
 
 ## 1	USB Webcam mit PC Software
 **Verwendete Produkte:**
-•	Logitech C930E USB Webcam
+- Logitech C930E USB Webcam
 -- 1080p 
 --	90° Sichtfeld
 --	4-fach-Zoom
-•	Software bcWebCam von QualitySoft
+- Software bcWebCam von QualitySoft
 -- Erkennung von EAN, QR, linearen Codes
 -- SDK zur Einbindung in eigene Programme
 
@@ -26,7 +26,9 @@ Gründe:
 --	Webcam hat nur 30 FPS. Kamera, die das im vorbeibewegen erkennen kann, wäre viel zu teuer.
 --	Autofokus ist nicht schnell genug. Fokus kann in Software fest eingestellt werden, dann müssen Barcodes aber immer in gleicher Entfernung vorbeibewegt werden. Bringt nur geringe Vorteile.
 -	Auflösung vs. Bilderkennungsrate: Bei hoher Auflösung können die Barcodes besser und in weiterer Entfernung erkannt werden, dafür benötigt die Software mehr Zeit für die Überprüfung/Aktualisierung des Bildes. Bei geringer Auflösung hat man zwar ein flüssigeres Bild, die Erkennung funktioniert jedoch trotzdem nicht besser.
--	Aktivierung von Erkennung von schrägen Barcodes erhöht die Erkennungszeit ebenfalls leicht.
+-	Aktivierung von Erkennung von schrägen Barcodes erhöht die Erkennungszeit ebenfalls leicht.  
+  
+
 ## 2	Mobile Kameras an Kühlschrank anbringen
 **Verwendete Produkte:**
 1.	GoPro Hero 5 Black
