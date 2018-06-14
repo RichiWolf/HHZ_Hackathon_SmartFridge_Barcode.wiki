@@ -10,6 +10,6 @@ Um ein energiesparendes System zu gewährleisten, sollen die Kameras nur aktivie
 Aufgrund der zeitlichen Begrenzung des Hackathons auf zwei Tage, ist eine vollständige Umsetzung der Serviceidee nicht möglich. Aus diesem Grund wird im Rahmen des Projekts eine Machbarkeitsanalyse durchgeführt. Hierfür werden verschiedene Kameras an unterschiedliche Positionen in und um den den Kühlschrank angebracht. Die daraus generierten Bilder werden auf ihre Qualität geprüft, wie gut die Produkte und deren Barcodes zu erkennen sind.
 
 # Value Proposition Canvas
-![Value Proposition Canvas](https://github.com/RichiWolf/HHZ_Hackathon_SmartFridge_Barcode/blob/master/VPC.png)
+![](https://github.com/RichiWolf/HHZ_Hackathon_SmartFridge_Barcode/blob/master/VPC.png)
 
 
