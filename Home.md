@@ -8,7 +8,7 @@ Die Serviceidee beschäftigt sich mit der automatischen Befüllung einer digital
 Um ein energiesparendes System zu gewährleisten, sollen die Kameras nur aktiviert werden, solange der Kühlschrank geöffnet ist. Das hat den zusätzlichen Vorteil, dass weniger nicht verwertbare Bilder entstehen, die ansonsten aussortiert werden müssten.
 
 Aufgrund der zeitlichen Begrenzung des Hackathons auf zwei Tage, ist eine vollständige Umsetzung der Serviceidee nicht möglich. Aus diesem Grund wird im Rahmen des Projekts eine Machbarkeitsstudie durchgeführt.  
-Hierfür werden zum einen verschiedene Kamerpositionen im und um den Kühlschrank herum evaluiert. Dazu wird statistisch geprüft, wie oft und wie gut der Barcode auf den generierten Bildern zu sehen ist.  
+Hierfür werden zum einen verschiedene Kamerapositionen im und um den Kühlschrank herum evaluiert. Dazu wird statistisch geprüft, wie oft und wie gut der Barcode auf den generierten Bildern zu sehen ist.  
 Zum anderen erfolgt eine Bewertung von verschiedenen Softwarelösungen zur visuellen Erkennung von Barcodes.
 
 
