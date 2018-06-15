@@ -7,7 +7,8 @@ Die Serviceidee beschäftigt sich mit der automatischen Befüllung einer digital
 
 Um ein energiesparendes System zu gewährleisten, sollen die Kameras nur aktiviert werden, solange der Kühlschrank geöffnet ist. Das hat den zusätzlichen Vorteil, dass weniger nicht verwertbare Bilder entstehen, die ansonsten aussortiert werden müssten.
 
-Aufgrund der zeitlichen Begrenzung des Hackathons auf zwei Tage, ist eine vollständige Umsetzung der Serviceidee nicht möglich. Aus diesem Grund wird im Rahmen des Projekts eine Machbarkeitsstudie durchgeführt. Hierfür werden verschiedene Kameras an unterschiedliche Positionen in und um den den Kühlschrank angebracht. Die dabei generierten Bilder werden auf ihre Qualität geprüft, wie gut die Produkte und deren Barcodes zu erkennen sind.
+Aufgrund der zeitlichen Begrenzung des Hackathons auf zwei Tage, ist eine vollständige Umsetzung der Serviceidee nicht möglich. Aus diesem Grund wird im Rahmen des Projekts eine Machbarkeitsstudie durchgeführt. Hierfür werden zum einen verschiedene Kamerpositionen im und um den Kühlschrank herum evaluiert. Dazu wird statistisch geprüft, wie oft und wie gut der Barcode auf den generierten Bildern zu sehen ist. 
+Zum anderen erfolgt eine Bewertung von verschiedenen Softwarelösungen zur visuellen Erkennung von Barcodes.
 
 
 # Value Proposition Canvas
@@ -18,4 +19,4 @@ Das von Osterwalder entwickelte Value Proposition Canvas wurde im Rahmen dieses 
 
 Der im Canvas beschriebene Service ermöglicht dem Nutzer seine Einkäufe mithilfe der automatisch erzeugten Einkaufsliste zu erledigen. Der Kunde spart sich die Zeit eine manuelle Einkaufsliste anzufertigen, vermeidet Fehleinkäufe und kann die Informationen überall über sein Smartphone abrufen.
 
-Das folgende Erklärvideo gibt nochmal Auskunft über den Nutzen und der Funktionsweise der Serviceidee: [Simple Show](https://videos.mysimpleshow.com/0aCBUDVING)
+Das folgende Erklärvideo liefert zusätzliche Informationen über den Nutzen und der Funktionsweise der Serviceidee: [Simple Show](https://videos.mysimpleshow.com/0aCBUDVING)
