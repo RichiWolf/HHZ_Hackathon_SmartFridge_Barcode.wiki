@@ -1,3 +1,23 @@
+# Inhaltsverzeichnis
+
+[1. Home](https://github.com/RichiWolf/HHZ_Hackathon_SmartFridge_Barcode/wiki)
+
+[2. Service Architektur nach Elgar Fleisch](https://github.com/RichiWolf/HHZ_Hackathon_SmartFridge_Barcode/wiki/2.-Service-Architektur-nach-Elgar-Fleisch)
+
+[3. Konzepte und Einbettung](https://github.com/RichiWolf/HHZ_Hackathon_SmartFridge_Barcode/wiki/3.-Konzepte-und-Einbettung)
+
+[4. Versuche](https://github.com/RichiWolf/HHZ_Hackathon_SmartFridge_Barcode/wiki/4.-Versuche)
+
+[5. Design Prinzipien](https://github.com/RichiWolf/HHZ_Hackathon_SmartFridge_Barcode/wiki/5.-Design-Prinzipien)
+
+[6. Bewertung des Geschäftsmodells](https://github.com/RichiWolf/HHZ_Hackathon_SmartFridge_Barcode/wiki/6.-Bewertung-des-Gesch%C3%A4ftsmodells)
+
+[7. Ergebnisse des Hackathons](https://github.com/RichiWolf/HHZ_Hackathon_SmartFridge_Barcode/wiki/7.-Ergebnisse-des-Hackathons)
+
+[8. Teammitglieder und Organisation](https://github.com/RichiWolf/HHZ_Hackathon_SmartFridge_Barcode/wiki/8.-Teammitglieder-und-Organisation)
+
+# Einleitung
+
 Dieses Projekt entstand im Rahmen des zweitägigen Hackathons des Master-Studiengangs "Services Computing" am Herman Hollerith Zentrum in Böblingen. Der Hackathon verfolgt das Ziel, verschiedene "Internet of Things" Ansätze im Bereich "Lernen und Lehren" und "Smart Home" zu testen und einen ersten MVP (Minimum Viable Product) zu erstellen. Als Ergebnis der Projekte soll eine Machbarkeitsstudie der Serviceidee, Einsatzmöglichkeiten sowie eine Konzeptbeschreibung  hervorgehen.
 
  
